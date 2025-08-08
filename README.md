@@ -2,6 +2,10 @@
 
 Astro Journal is a clean, offline-first mobile journaling app that blends astrology with mindful self-reflection. Users can view daily horoscopes, write journal entries, and set reminder notifications to build a consistent habit.
 
+### 🎥 YouTube Video
+
+https://youtube.com/shorts/G9u5vUo_D6I?feature=share
+
 ---
 
 ### 📱 Features
