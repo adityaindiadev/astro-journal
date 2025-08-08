@@ -1,50 +1,82 @@
-# Welcome to your Expo app 👋
+# 🌌 Astro Journal App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Astro Journal is a clean, offline-first mobile journaling app that blends astrology with mindful self-reflection. Users can view daily horoscopes, write journal entries, and set reminder notifications to build a consistent habit.
 
-## Get started
+---
 
-1. Install dependencies
+### 📱 Features
 
-   ```bash
-   npm install
-   ```
+-   🔮 **Daily Horoscope:** Get your daily horoscope based on your zodiac sign.
+-   📝 **Journaling:** Write and save journal entries locally for each day.
+-   🔔 **Reminders:** Set push notifications to remind you to journal.
+-   💾 **Offline Support:** All your data is stored securely on your device, so you don't need an internet connection.
 
-2. Start the app
 
-   ```bash
-   npx expo start
-   ```
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### 🚀 Getting Started
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+#### Prerequisites
 
-## Get a fresh project
+-   Node.js
+-   Expo CLI (`npm install -g expo-cli`)
 
-When you're ready, run:
+#### Installation
 
-```bash
-npm run reset-project
-```
+1.  Clone the repository:
+    ```bash
+    git clone <this repo>
+    ```
+2.  Navigate to the project directory:
+    ```bash
+    cd astro-journal
+    ```
+3.  Install dependencies:
+    ```bash
+    npm install
+    ```
+4.  Run the app:
+    ```bash
+    npx expo start
+    ```
+    -   Press `i` to run on an iOS Simulator.
+    -   Press `a` to run on an Android Emulator.
+    -   Scan the QR code with the **Expo Go** app on your phone.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+### 🧠 Product Vision
 
-To learn more about developing your project with Expo, look at the following resources:
+Astro Journal is designed for the 18-35 age group who are interested in spirituality, mindfulness, and self-growth. It combines the emotional trigger of daily horoscopes with the powerful habit of journaling to create a unique and engaging self-reflection tool.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### 🔮 Future Enhancements (Roadmap)
 
-## Join the community
+-   **Calendar View:** Easily view and access past journal entries with a calendar.
+-   **Cloud Sync & Backup:** Securely back up your journal entries to the cloud.
+-   **Security:** Protect your data with a password or biometric lock.
+-   **Customization:** Switch between dark and light themes.
+-   **Recurring Notifications:** Set up reminders that repeat daily or weekly.
 
-Join our community of developers creating universal apps.
+---
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### 🧪 Tech Stack
+
+-   **Framework:** React Native (Expo)
+-   **State Management:** Context API
+-   **Local Storage:** AsyncStorage
+-   **Notifications:** Expo Notifications
+-   **API:** Aztro API / Mock Data
+
+---
+
+### ✨ Credits
+
+Made with ❤️ by Aditya.
+
+Contributions and feedback are welcome!
+
+### 📬 Contact
+
+-   **Email:** `aditya.inda.dev@gmail.com`
+-   **GitHub:** `@adityaindiadev`
