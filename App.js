@@ -1,8 +1,7 @@
 import React from 'react';
 // import AnimatedEx from './src/Animations/Animated/Basic';
 // import InfiniteScroll from './src/InfiniteScroll/'
-import AstroApp from './src/AstroApp/AstroApp';
-
+import EventApp from "./src/eventApp/EventApp";
 
 
 export default function App() {
@@ -15,7 +14,8 @@ export default function App() {
      {/* <BallBounce/> */}
      {/* <AnimatedEx/> */}
      {/* <InfiniteScroll/> */}
-     <AstroApp/>
+     {/* <AstroApp/> */}
+     <EventApp/>
     </>
   );
 }

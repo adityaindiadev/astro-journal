@@ -1,32 +1,43 @@
-# 🌌 Astro Journal App
+# Event Subscription App
 
-Astro Journal is a clean, offline-first mobile journaling app that blends astrology with mindful self-reflection. Users can view daily horoscopes, write journal entries, and set reminder notifications to build a consistent habit.
+A simple React Native app where users can:
+- View a list of events.
+- Subscribe to events (if not already subscribed).
+- View their subscribed events in a modal.
+- Manage users on the Users screen.
+
+---
 
 ### 🎥 YouTube Video
 
-https://youtube.com/shorts/G9u5vUo_D6I?feature=share
+https://youtube.com/shorts/tBXkoeUOd9s
 
 ---
 
-### 📱 Features
+## How to Use the App (Step by Step)
 
--   🔮 **Daily Horoscope:** Get your daily horoscope based on your zodiac sign.
--   📝 **Journaling:** Write and save journal entries locally for each day.
--   🔔 **Reminders:** Set push notifications to remind you to journal.
--   💾 **Offline Support:** All your data is stored securely on your device, so you don't need an internet connection.
-
-
+1. On the first screen, you will see the **Add User** section. By default, there is one user already created.  
+2. You can create more users by entering a name and adding them.  
+3. After selecting/opening a user, you can create new events for that user.  
+4. Below, you can see the **list of events** created.  
+5. Each event has a **Subscribe button** (only visible if the user has not already subscribed).  
+6. Once subscribed, that event will no longer show the subscribe button.  
+7. To view all your subscribed events, click the **Subscribed List button**.  
+8. A modal will open in the middle of the screen, showing the list of all subscribed events for that user.  
 
 ---
 
-### 🚀 Getting Started
+## 🚀 Features
+- Event list with **Subscribe** button.
+- Prevents duplicate subscriptions (button hidden if already subscribed).
+- Subscribed events shown in a **popup modal**.
+- Users screen with improved design and colors.
+- Clean, modern UI.
 
-#### Prerequisites
+---
 
--   Node.js
--   Expo CLI (`npm install -g expo-cli`)
+## 📦 Installation
 
-#### Installation
 
 1.  Clone the repository:
     ```bash
@@ -34,7 +45,7 @@ https://youtube.com/shorts/G9u5vUo_D6I?feature=share
     ```
 2.  Navigate to the project directory:
     ```bash
-    cd astro-journal
+    cd event-subscription-app
     ```
 3.  Install dependencies:
     ```bash
@@ -42,45 +53,5 @@ https://youtube.com/shorts/G9u5vUo_D6I?feature=share
     ```
 4.  Run the app:
     ```bash
-    npx expo start
+    npx react-native run-ios or npx react-native run-android
     ```
-    -   Press `i` to run on an iOS Simulator.
-    -   Press `a` to run on an Android Emulator.
-    -   Scan the QR code with the **Expo Go** app on your phone.
-
----
-
-### 🧠 Product Vision
-
-Astro Journal is designed for the 18-35 age group who are interested in spirituality, mindfulness, and self-growth. It combines the emotional trigger of daily horoscopes with the powerful habit of journaling to create a unique and engaging self-reflection tool.
-
-### 🔮 Future Enhancements (Roadmap)
-
--   **Calendar View:** Easily view and access past journal entries with a calendar.
--   **Cloud Sync & Backup:** Securely back up your journal entries to the cloud.
--   **Security:** Protect your data with a password or biometric lock.
--   **Customization:** Switch between dark and light themes.
--   **Recurring Notifications:** Set up reminders that repeat daily or weekly.
-
----
-
-### 🧪 Tech Stack
-
--   **Framework:** React Native (Expo)
--   **State Management:** Context API
--   **Local Storage:** AsyncStorage
--   **Notifications:** Expo Notifications
--   **API:** Aztro API / Mock Data
-
----
-
-### ✨ Credits
-
-Made with ❤️ by Aditya.
-
-Contributions and feedback are welcome!
-
-### 📬 Contact
-
--   **Email:** `aditya.inda.dev@gmail.com`
--   **GitHub:** `@adityaindiadev`
