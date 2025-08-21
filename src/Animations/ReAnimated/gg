@@ -1,0 +1,56 @@
+// BallBounce.tsx
+import React, { useEffect } from 'react';
+import { View, StyleSheet } from 'react-native';
+import Animated, {
+  useSharedValue,
+  useAnimatedStyle,
+  withTiming,
+  withRepeat,
+  Easing,
+} from 'react-native-reanimated';
+
+const BallBounce = () => {
+  const translateY = useSharedValue(0); // Y offset of the ball
+
+  useEffect(() => {
+    // Repeated bouncing
+    translateY.value = withRepeat(
+      withTiming(-150, {
+        duration: 500,
+        easing: Easing.out(Easing.quad), // Bounce up
+      }),
+      -1, // infinite
+      true // reverse (bounce back down)
+    );
+  }, []);
+
+  const animatedStyle = useAnimatedStyle(() => {
+    return {
+      transform: [{ translateY: translateY.value }],
+    };
+  });
+
+  return (
+    <View style={styles.container}>
+      <Animated.View style={[styles.ball, animatedStyle]} />
+    </View>
+  );
+};
+
+export default BallBounce;
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'flex-end',
+    alignItems: 'center',
+    paddingBottom: 100,
+    backgroundColor: '#f5f5f5',
+  },
+  ball: {
+    width: 50,
+    height: 50,
+    borderRadius: 25,
+    backgroundColor: 'dodgerblue',
+  },
+});

@@ -1,9 +1,9 @@
 import { createStackNavigator } from '@react-navigation/stack';
 import * as Notifications from 'expo-notifications';
 import React, { useEffect } from 'react';
+import AnimatedEx from './src/Animations/Animated/Basic';
+// import InfiniteScroll from './src/InfiniteScroll/'
 import { AppProvider } from './src/context/AppContext';
-import HomeScreen from './src/screens/HomeScreen';
-import JournalScreen from './src/screens/JournalScreen';
 
 const Stack = createStackNavigator();
 
@@ -35,10 +35,9 @@ export default function App() {
 
   return (
     <AppProvider>
-      <Stack.Navigator initialRouteName="Home">
-        <Stack.Screen name="Home" component={HomeScreen} />
-        <Stack.Screen name="Journal" component={JournalScreen} />
-      </Stack.Navigator>
+     {/* <BallBounce/> */}
+     <AnimatedEx/>
+     {/* <InfiniteScroll/> */}
     </AppProvider>
   );
 }
